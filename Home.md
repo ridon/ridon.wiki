@@ -1,0 +1,47 @@
+[Ridon](http://www.youtube.com/watch?v=epK-GJaCIII)
+
+# Quick start:
+
+## Initialize work directory
+
+```
+mkdir ridon
+cd ridon
+export RIDON=$(pwd)
+```
+
+## Get repo tool
+
+```
+cd $RIDON
+mkdir tools
+cd tools
+wget http://commondatastorage.googleapis.com/git-repo-downloads/repo
+chmod a+x repo
+cd $RIDON
+```
+
+## Setup source code
+```
+cd $RIDON
+mkdir ridon-4.2
+cd ridon-4.2
+../tools/repo init -u git://github.com/ridon/ridon-manifest.git -b ridon-4.2
+```
+
+## Sync source code
+```
+cd $RIDON
+cd ridon-4.2
+$RIDON/tools/repo sync
+vendor/ridon/get-prebuilts
+```
+
+## Build
+```
+export ANDROID_JAVA_HOME=$JAVA_HOME
+cd $RIDON/ridon-4.2
+. build/envsetup.sh
+lunch
+make bacon
+```
