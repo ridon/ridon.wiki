@@ -1,4 +1,10 @@
-[Ridon](http://www.youtube.com/watch?v=epK-GJaCIII)
+# Intro
+
+Ridon is mobile operating system built on top of Replicant, CyanogenMod and Android Open Source Project. Ridon is part of BlankOn Project.
+
+# Meaning
+
+Click here: [Ridon](http://www.youtube.com/watch?v=epK-GJaCIII)
 
 # Quick start:
 
