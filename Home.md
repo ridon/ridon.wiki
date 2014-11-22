@@ -1,6 +1,6 @@
 # Intro
 
-Ridon is a mobile operating system built on top of Replicant, CyanogenMod and Android Open Source Project. Ridon is part of BlankOn Project. The goal is to have a mobile port of BlankOn operating system with custom UI/UX and specific functions.
+Ridon is a mobile operating system built on top of Replicant, CyanogenMod and Android Open Source Project. Ridon is part of BlankOn Project. The goal is to have a mobile port of BlankOn operating system with custom UI/UX and it is not meant to have a full compatibility with common Android ecosystem with Google cloud infrastructure.
 
 # Meaning
 
