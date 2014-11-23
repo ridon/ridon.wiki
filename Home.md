@@ -41,11 +41,13 @@ cd $RIDON
 cd ridon-4.2
 $RIDON/tools/repo sync
 vendor/ridon/get-prebuilts
+prebuilts/misc/linux-x86/ccache/ccache -M 50G
 ```
 
 ## Build
 ```
 export ANDROID_JAVA_HOME=$JAVA_HOME
+export CCACHE=1
 cd $RIDON/ridon-4.2
 . build/envsetup.sh
 lunch
