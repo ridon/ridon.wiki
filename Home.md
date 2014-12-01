@@ -32,7 +32,7 @@ cd $RIDON
 cd $RIDON
 mkdir ridon-4.2
 cd ridon-4.2
-../tools/repo init --depth 1 -u git://github.com/ridon/ridon-manifest.git -b ridon-4.2
+../tools/repo init --depth 1 -u git://github.com/ridon/ridon.git -b ridon-4.2
 ```
 
 ## Sync source code
