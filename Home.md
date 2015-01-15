@@ -6,6 +6,10 @@ Ridon is a mobile operating system built on top of Replicant, CyanogenMod and An
 
 Click here: [Ridon](http://www.youtube.com/watch?v=epK-GJaCIII)
 
+# Before start
+
+For beginner, please read and try build from http://redmine.replicant.us/projects/replicant/wiki/GalaxyNoteN7000Build
+
 # Quick start:
 
 ## Initialize work directory
