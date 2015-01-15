@@ -8,6 +8,8 @@ Click here: [Ridon](http://www.youtube.com/watch?v=epK-GJaCIII)
 
 # Quick start:
 
+Below are steps to get the emulator images.
+
 ## Initialize work directory
 
 ```
@@ -50,6 +52,11 @@ export ANDROID_JAVA_HOME=$JAVA_HOME
 export CCACHE=1
 cd $RIDON/ridon-5.0
 . build/envsetup.sh
-lunch
-make bacon
+lunch ridon_emulator_x86-userdebug
+cp build/core/root.mk Makefile 
+make 
 ```
+
+## Result
+
+We will get `system.img`, `kernel`, `ramdisk.img`.
