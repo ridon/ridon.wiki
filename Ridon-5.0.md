@@ -1,14 +1,6 @@
-# Intro
-
-Ridon is a mobile operating system built on top of Replicant, CyanogenMod and Android Open Source Project. Ridon is part of [The BlankOn Project](http://di.blankon.in). The goal is to have a mobile port of BlankOn operating system with custom UI/UX and it is not meant to have a full compatibility with common Android ecosystem with Google cloud infrastructure (although you may want to (and can) add that feature yourself).
-
-# Meaning
-
-Click here: [Ridon](http://www.youtube.com/watch?v=epK-GJaCIII)
-
 # Quick start:
 
-Below are steps to get the emulator images.
+Below are steps to get the emulator images for Ridon 5.0.
 
 ## Initialize work directory
 
@@ -59,4 +51,4 @@ make
 
 ## Result
 
-We will get `system.img`, `kernel`, `ramdisk.img`.
+We will get `system.img`, `kernel`, `ramdisk.img`. Then we can load them using Android emulator.
