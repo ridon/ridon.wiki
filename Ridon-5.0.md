@@ -24,8 +24,8 @@ cd $RIDON
 ## Setup source code
 ```
 cd $RIDON
-mkdir ridon-5-0
-cd ridon-5-0
+mkdir ridon-5.0
+cd ridon-5.0
 ../tools/repo init --depth 1 -u git://github.com/ridon/ridon.git -b ridon-5.0
 ```
 
