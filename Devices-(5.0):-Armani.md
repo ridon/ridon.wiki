@@ -1,4 +1,6 @@
-# Armani
+# Xiaomi RedMi 1s (Armani)
+
+* Site:  http://www.mi.com/in/redmi1s/
 
 ## Setup
 Please follow setup instructions described in 
