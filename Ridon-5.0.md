@@ -1,6 +1,4 @@
-# Quick start:
-
-Below are steps to get the emulator images for Ridon 5.0.
+# Setup:
 
 ## Initialize work directory
 
@@ -46,7 +44,7 @@ cd $RIDON/ridon-5.0
 . build/envsetup.sh
 ```
 
-## Build Ridon 5.0 emulator
+# Build Ridon 5.0 emulator
 ```
 
 lunch ridon_emulator_x86-userdebug
