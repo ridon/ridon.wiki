@@ -5,12 +5,12 @@ Please follow setup instructions described in
 [this page](https://github.com/ridon/ridon/wiki/Ridon-5.0)
 
 ## Device repository setup
-Get [this ridon-device.xml](https://raw.githubusercontent.com/ridon/ridon-device-xiaomi-armani/ridon-5.0/ridon-device.xml)
+Get [this ridon-device.xml](https://raw.githubusercontent.com/ridon/ridon-device-xiaomi-redmi1s/ridon-5.0/ridon-device.xml)
 
 ```
 cd $RIDON/ridon-5.0
 mkdir -p .repo/local_manifests
-wget -O .repo/local_manifests/ridon-device.xml https://raw.githubusercontent.com/ridon/ridon-device-xiaomi-armani/ridon-5.0/ridon-device.xml
+wget -O .repo/local_manifests/ridon-device.xml https://raw.githubusercontent.com/ridon/ridon-device-xiaomi-redmi1s/ridon-5.0/ridon-device.xml
 ../tools/repo sync
 
 ```
