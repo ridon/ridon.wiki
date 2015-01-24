@@ -8,5 +8,4 @@ Click here: [Ridon](http://www.youtube.com/watch?v=epK-GJaCIII)
 
 # Before start
 
-For beginner, please read and try build from http://redmine.replicant.us/projects/replicant/wiki/GalaxyNoteN7000Build
-
+For beginner, please try build Ridon 5.0 emulator by following the instructions in [this page](https://github.com/ridon/ridon/wiki/Ridon-5.0)
