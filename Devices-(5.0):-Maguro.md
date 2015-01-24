@@ -1,4 +1,6 @@
-# Maguro
+# Samsung Galaxy Nexus (Maguro)
+
+* Site: http://www.samsung.com/us/mobile/cell-phones/SPH-L700ZKASPR
 
 ## Setup
 Please follow setup instructions described in 
