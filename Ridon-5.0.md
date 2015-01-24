@@ -38,12 +38,17 @@ vendor/ridon/get-prebuilts
 prebuilts/misc/linux-x86/ccache/ccache -M 50G
 ```
 
-## Build
+## Build preparation
 ```
 export ANDROID_JAVA_HOME=$JAVA_HOME
 export CCACHE=1
 cd $RIDON/ridon-5.0
 . build/envsetup.sh
+```
+
+## Build Ridon 5.0 emulator
+```
+
 lunch ridon_emulator_x86-userdebug
 cp build/core/root.mk Makefile 
 make 
