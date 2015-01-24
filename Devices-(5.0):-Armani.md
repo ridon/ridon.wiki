@@ -23,6 +23,6 @@ make -j9 otapackage
 ```
 
 ## Result
-You will have a zip file in `$RIDON/ridon-5.0/out/target/product/maguro/` directory which you can transfer into an Armani device and use recovery tool to flash it.
+You will have a zip file in `$RIDON/ridon-5.0/out/target/product/armani/` directory which you can transfer into an Armani device and use recovery tool to flash it.
 
 ##
