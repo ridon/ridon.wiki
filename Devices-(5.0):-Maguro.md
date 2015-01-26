@@ -21,10 +21,11 @@ wget -O .repo/local_manifests/ridon-device.xml https://raw.githubusercontent.com
 ```
 . build/envsetup.sh
 lunch ridon-maguro_userdebug
+cp build/core/root.mk Makefile 
 make -j9 otapackage
 ```
 
 ## Result
 You will have a zip file in `$RIDON/ridon-5.0/out/target/product/maguro/` directory which you can transfer into a Maguro device and use recovery tool to flash it.
 
-##
+
