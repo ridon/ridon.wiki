@@ -44,14 +44,5 @@ cd $RIDON/ridon-5.0
 . build/envsetup.sh
 ```
 
-# Build Ridon 5.0 emulator
-```
+Then you can build for the devices listed in the menu shown on the top right of this page.
 
-lunch ridon_emulator_x86-userdebug
-cp build/core/root.mk Makefile 
-make 
-```
-
-## Result
-
-We will get `system.img`, `kernel`, `ramdisk.img`. Then we can load them using Android emulator.
