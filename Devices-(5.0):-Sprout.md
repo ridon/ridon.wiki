@@ -21,10 +21,36 @@ wget -O .repo/local_manifests/ridon-device.xml https://raw.githubusercontent.com
 ```
 . build/envsetup.sh
 lunch ridon-sprout_userdebug
-make -j9 otapackage
+make -j9 bacon
 ```
 
 ## Result
 You will have a zip file in `$RIDON/ridon-5.0/out/target/product/sprout/` directory which you can transfer into a Sprout device and use recovery tool to flash it.
 
-##
+## Problems
+### Kernel does not work
+At the moment we need to replace the kernel with the old prebuilt one. Get [mkboot tools](https://github.com/xiaolu/mkbootimg_tools) and do this procedure below:
+
+Extract the built boot.img:
+```
+cd $RIDON/ridon-5.0/out/target/product/sprout/
+mkbootimg boot.img boot.img-extract
+```
+
+Copy the prebuilt kernel:
+```
+cp $RIDON/ridon-5.0/device/google/sprout/kernel zImage boot.img-extract/
+```
+
+Rebuild the boot.img, and rename it to `boot-modified.img`.
+```
+mkbootimg boot.img-extract boot-modified.img
+```
+
+Turn on your Sprout device and go to bootloader mode (a.k.a Fastboot mode). When you see `FASTBOOT mode` on the screen, fire this command:
+```
+fastboot flash boot boot-modified.img
+fastboot reboot
+```
+
+You should be able to boot now.
