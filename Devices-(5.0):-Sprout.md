@@ -54,3 +54,8 @@ fastboot reboot
 ```
 
 You should be able to boot now.
+
+## Flashable Zip
+```
+http://pendekar.blankon.in/~princeofgiri/ridon/ridon-5-20150207-UNOFFICIAL-sprout.zip
+```
