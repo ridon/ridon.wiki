@@ -1,3 +1,6 @@
+# Preparing
+Read https://github.com/ridon/ridon/wiki/Installing-Dependencies
+
 # Setup:
 
 ## Initialize work directory
