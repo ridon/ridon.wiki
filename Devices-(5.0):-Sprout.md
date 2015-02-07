@@ -56,6 +56,5 @@ fastboot reboot
 You should be able to boot now.
 
 ## Flashable Zip
-```
-http://pendekar.blankon.in/~princeofgiri/ridon/ridon-5-20150207-UNOFFICIAL-sprout.zip
-```
+* [ROM](http://pendekar.blankon.in/~princeofgiri/ridon/ridon-5-20150207-UNOFFICIAL-sprout.zip)
+* [Boot Image](http://pendekar.blankon.in/~princeofgiri/ridon/boot-modified.img)
