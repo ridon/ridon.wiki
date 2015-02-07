@@ -34,17 +34,17 @@ At the moment we need to replace the kernel with the old prebuilt one. Get [mkbo
 Extract the built boot.img:
 ```
 cd $RIDON/ridon-5.0/out/target/product/sprout/
-mkbootimg boot.img boot.img-extract
+mkboot boot.img boot.img-extract
 ```
 
 Copy the prebuilt kernel:
 ```
-cp $RIDON/ridon-5.0/device/google/sprout/kernel zImage boot.img-extract/
+cp $RIDON/ridon-5.0/device/google/sprout/kernel boot.img-extract/zImage
 ```
 
 Rebuild the boot.img, and rename it to `boot-modified.img`.
 ```
-mkbootimg boot.img-extract boot-modified.img
+mkboot boot.img-extract boot-modified.img
 ```
 
 Turn on your Sprout device and go to bootloader mode (a.k.a Fastboot mode). When you see `FASTBOOT mode` on the screen, fire this command:
