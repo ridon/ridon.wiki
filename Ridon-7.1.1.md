@@ -1,5 +1,7 @@
 # Install SDK
-If you haven’t previously installed adb and fastboot, you can . Extract it using: unzip platform-tools-latest-linux.zip -d ~
+If you haven’t previously installed adb and fastboot, you can [download from Google](https://dl.google.com/android/repository/platform-tools-latest-linux.zip). Extract it using: unzip platform-tools-latest-linux.zip -d ~
+
+Now we have to add adb and fastboot to our path. Open ~/.profile and add the following:
 
 Now we have to add adb and fastboot to our path. Open ~/.bashrc and add the following:
 ```
