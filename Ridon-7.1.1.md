@@ -12,58 +12,54 @@ fi
 # Install the build packages
 You'll need:
 ```
-bc bison build-essential curl flex g++-multilib gcc-multilib git gnupg gperf imagemagick lib32ncurses5-dev lib32readline-gplv2-dev lib32z1-dev libesd0-dev liblz4-tool libncurses5-dev libsdl1.2-dev libwxgtk2.8-dev libxml2 libxml2-utils lzop openssl-dev pngcrush rsync schedtool squashfs-tools xsltproc zip zlib1g-dev
+bc bison build-essential curl flex g++-multilib gcc-multilib git gnupg gperf imagemagick lib32ncurses5-dev lib32readline-gplv2-dev lib32z1-dev libesd0-dev liblz4-tool libncurses5-dev libsdl1.2-dev libwxgtk2.8-dev libxml2 libxml2-utils lzop openssl-dev pngcrush rsync schedtool squashfs-tools xsltproc zip zlib1g-dev openjdk-8-jdk
 ```
 For Ubuntu 15.10 (wily) and newer, substitute: lib32readline-gplv2-dev → lib32readline6-dev
 
 For Ubuntu 16.04 (xenial) and newer, substitute: libwxgtk2.8-dev → libwxgtk3.0-dev
 
 
-# Setup:
+# Prepare Directories
+You’ll need to set up some directories in your build environment.
 
-## Initialize work directory
-
+To create them:
 ```
-mkdir ridon
-cd ridon
-export RIDON=$(pwd)
-```
-
-## Get repo tool
-
-```
-cd $RIDON
-mkdir tools
-cd tools
-wget http://commondatastorage.googleapis.com/git-repo-downloads/repo
-chmod a+x repo
-cd $RIDON
+$ mkdir -p ~/bin
+$ mkdir -p ~/ridon/system
 ```
 
-## Setup source code
+# Install the repo command
+
+Enter the following to download the repo binary and make it executable (runnable):
 ```
-cd $RIDON
-mkdir ridon-5.0
-cd ridon-5.0
-../tools/repo init --depth 1 -u git://github.com/ridon/ridon.git -b ridon-5.0
+$ curl https://storage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
+$ chmod a+x ~/bin/repo
 ```
 
-## Sync source code
+# Put the ~/bin directory in your path of execution
+
+In recent versions of Ubuntu/Debian, ~/bin should already be in your PATH. You can check this by opening ~/.bashrc with a text editor and verifying the following code exists (add it if it is missing):
+
 ```
-cd $RIDON
-cd ridon-5.0
-$RIDON/tools/repo sync
-vendor/ridon/get-prebuilts
-prebuilts/misc/linux-x86/ccache/ccache -M 50G
+# set PATH so it includes user's private bin if it exists
+if [ -d "$HOME/bin" ] ; then
+    PATH="$HOME/bin:$PATH"
+fi
 ```
 
-## Build preparation
+Then, run source ~/.bashrc to update your environment.
+
+# Initialize source repository
+
+Enter the following to initialize the repository:
 ```
-export ANDROID_JAVA_HOME=$JAVA_HOME
-export CCACHE=1
-cd $RIDON/ridon-5.0
-. build/envsetup.sh
+$ cd ~/ridon/system
+$ repo init -u https://github.com/ridon/ridon.git -b ridon-7.1.1
 ```
 
-Then you can build for the devices listed in the menu shown on the top right of this page.
+# Download the source code
+To start the download of the source code to your computer:
+```
+$ repo sync
+```
 
