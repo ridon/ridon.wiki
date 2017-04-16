@@ -8,9 +8,13 @@ Please follow setup instructions described in
 
 ## Build
 ```
-. build/envsetup.sh
-lunch aosp-bacon_userdebug
-mka bacon
+source build/envsetup.sh
+breakfast bacon
+export USE_CCACHE=1
+prebuilts/misc/linux-x86/ccache/ccache -M 50G
+export ANDROID_JACK_VM_ARGS="-Dfile.encoding=UTF-8 -XX:+TieredCompilation -Xmx4G"
+croot
+brunch bacon
 ```
 
 ## Result
