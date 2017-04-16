@@ -54,7 +54,7 @@ Then, run source ~/.bashrc to update your environment.
 Enter the following to initialize the repository:
 ```
 $ cd ~/ridon/system
-$ repo init -u https://github.com/ridon/ridon.git -b ridon-7.1.1
+$ repo init -u https://github.com/ridon/ridon.git --depth 1 -b ridon-7.1.2
 ```
 
 # Download the source code
