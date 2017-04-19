@@ -4,7 +4,7 @@
 
 ## Setup
 Please follow setup instructions described in 
-[this page](https://github.com/ridon/ridon/wiki/Ridon-7.1.1)
+[this page](https://github.com/ridon/ridon/wiki/Ridon-7.1.2)
 
 ## Build
 ```
