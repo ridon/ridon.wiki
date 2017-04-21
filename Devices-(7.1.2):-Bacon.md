@@ -6,7 +6,18 @@
 Please follow setup instructions described in 
 [this page](https://github.com/ridon/ridon/wiki/Ridon-7.1.2)
 
+## Device repository setup
+Get [this device-bacon.xml](https://raw.githubusercontent.com/ridon/local_manifests/ridon-7.1.2/device_bacon.xml)
+
+```
+mkdir -p .repo/local_manifests
+
+wget -O .repo/local_manifests/roomservice.xml https://raw.githubusercontent.com/ridon/local_manifests/ridon-7.1.2/device_bacon.xml
+repo sync
+```
+
 ## Build
+
 ```
 source build/envsetup.sh
 breakfast bacon
