@@ -4,6 +4,16 @@
 Please follow setup instructions described in 
 [this page](https://github.com/ridon/ridon/wiki/Ridon-7.1.2)
 
+## Device repository setup
+Get [this device-gts210ltexx.xml](https://raw.githubusercontent.com/ridon/local_manifests/ridon-7.1.2/device_gts210ltexx.xml)
+
+```
+mkdir -p .repo/local_manifests
+
+wget -O .repo/local_manifests/roomservice.xml https://raw.githubusercontent.com/ridon/local_manifests/ridon-7.1.2/device_gts210ltexx.xml
+repo sync
+```
+
 ## Build
 ```
 source build/envsetup.sh
