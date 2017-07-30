@@ -12,7 +12,7 @@ Get [this device-hero2lte.xml](https://github.com/ridon/local_manifests/blob/rid
 ```
 mkdir -p .repo/local_manifests
 
-wget -O .repo/local_manifests/roomservice.xml https://github.com/ridon/local_manifests/blob/ridon-7.1.2/device_hero2lte.xml
+wget -O .repo/local_manifests/roomservice.xml https://raw.githubusercontent.com/ridon/local_manifests/ridon-7.1.2/device_hero2lte.xml
 repo sync
 ```
 
