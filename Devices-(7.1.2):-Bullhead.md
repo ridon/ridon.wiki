@@ -7,7 +7,7 @@ Please follow setup instructions described in
 [this page](https://github.com/ridon/ridon/wiki/Ridon-7.1.2)
 
 ## Device repository setup
-Get [this [device-bullhead.xml](https://raw.githubusercontent.com/ridon/local_manifests/ridon-7.1.2/device_bullhead.xml)
+Get [this device-bullhead.xml](https://raw.githubusercontent.com/ridon/local_manifests/ridon-7.1.2/device_bullhead.xml)
 
 ```
 mkdir -p .repo/local_manifests
