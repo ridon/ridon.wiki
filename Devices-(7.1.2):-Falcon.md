@@ -26,6 +26,6 @@ brunch falcon
 ```
 
 ## Result
-You will have a zip file in `out/target/product/falcon/` directory which you can transfer into an Bacon device and use recovery tool to flash it.
+You will have a zip file in `out/target/product/falcon/` directory which you can transfer into an Falcon device and use recovery tool to flash it.
 
 ##
