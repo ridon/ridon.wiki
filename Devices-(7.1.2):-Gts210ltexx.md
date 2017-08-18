@@ -26,6 +26,6 @@ brunch gts210ltexx
 ```
 
 ## Result
-You will have a zip file in `out/target/product/gts210ltexx/` directory which you can transfer into an Bacon device and use recovery tool to flash it.
+You will have a zip file in `out/target/product/gts210ltexx/` directory which you can transfer into an Gts210ltexx device and use recovery tool to flash it.
 
 ##
