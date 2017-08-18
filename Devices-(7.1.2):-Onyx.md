@@ -29,6 +29,6 @@ brunch onyx
 ```
 
 ## Result
-You will have a zip file in `out/target/product/onyx/` directory which you can transfer into an Bacon device and use recovery tool to flash it.
+You will have a zip file in `out/target/product/onyx/` directory which you can transfer into an Onyx device and use recovery tool to flash it.
 
 ##
