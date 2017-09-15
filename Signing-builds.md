@@ -16,13 +16,13 @@ When you're asked for the password the first time (which is the `releasekey`), e
 The building is supposed to be done manually because of the use of the password.
 
 ```
-export PRODUCT_DEFAULT_DEV_CERTIFICATE=~/.ridon-certs/
+$ export PRODUCT_DEFAULT_DEV_CERTIFICATE=~/.ridon-certs/
 # ... then breakfast...but not brunch
-croot
-mka target-files-package dist
-export MODVERSION=`grep -r ro.modversion $OUT/system/build.prop | cut -f2 -d=`
-./build/tools/releasetools/sign_target_files_apks -o -d ~/.ridon-certs out/dist/*-target_files-*.zip signed-target_files.zip
-./build/tools/releasetools/ota_from_target_files -k ~/.ridon-certs/releasekey --block --backup=true signed-target_files.zip $OUT/ridon-$MODVERSION-signed.zip
-ls -l $OUT/*signed.zip
+$ croot
+$ mka target-files-package dist
+$ export MODVERSION=`grep -r ro.modversion $OUT/system/build.prop | cut -f2 -d=`
+$ ./build/tools/releasetools/sign_target_files_apks -o -d ~/.ridon-certs out/dist/*-target_files-*.zip signed-target_files.zip
+$ ./build/tools/releasetools/ota_from_target_files -k ~/.ridon-certs/releasekey --block --backup=true signed-target_files.zip $OUT/ridon-$MODVERSION-signed.zip
+$ ls -l $OUT/*signed.zip
 ```
 The output is the `ridon-$MODVERSION-signed.zip` file in the `$OUT` directory. 
