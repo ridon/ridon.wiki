@@ -5,6 +5,7 @@ Prepare all test keys and certificates needed to sign the apks as well as the im
 ```
 $ mkdir ~/.ridon-certs
 $ export subject='/C=ID/ST=Jawa Barat/L=Bojong Baru/O=Ridon/OU=Ridon Builders/CN=build.ridon.id/emailAddress=builder@ridon.id'
+$ croot
 $ for x in releasekey platform shared media; do ./development/tools/make_key ~/.ridon-certs/$x "$subject";done
 ```
 
