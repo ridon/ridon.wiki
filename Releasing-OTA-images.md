@@ -30,9 +30,9 @@ $ pushd ~/ridon/ROM/api/v1/$CM_BUILD/$BUILD_TYPE/$BUILD_NUMBER
 $ pod
 ```
 
-## update.json
+## updates.json
 
-Edit `update.json` file with information as described below.
+Edit `updates.json` file with information as described below.
 
 ### ID
 ```
@@ -48,7 +48,7 @@ $ ID=${ID32:0:24}
 * `URL` is the full URL of the image
 
 
-This is the format of `update.json`
+This is the format of `updates.json`
 ```
 {
   "response": [
