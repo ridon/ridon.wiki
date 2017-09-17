@@ -46,6 +46,7 @@ $ ID=${ID32:0:24}
 * `ID` is the ID as captured above. Must have quotes
 * `BUILD_TYPE` is the build type: `unofficial`, `nightly`, etc
 * `URL` is the full URL of the image
+* `VERSION` is the version of the original image version. `grep -r ro.cm.build.version= out/target/product/bacon/system`
 
 
 This is the format of `updates.json`
@@ -58,7 +59,7 @@ This is the format of `updates.json`
       "id": "ID", 
       "romtype": "BUILD_TYPE", 
       "url": "URL", 
-      "version": "7.0"
+      "version": "VERSION"
     }
   ]
 }
