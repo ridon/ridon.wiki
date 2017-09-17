@@ -22,7 +22,6 @@ $ git clone git@github.com:ridon/ridon_keys.git
 The building is supposed to be done manually because of the use of the password.
 
 ```
-$ export PRODUCT_DEFAULT_DEV_CERTIFICATE=~/.ridon-certs/
 # ... then breakfast...but not brunch
 $ croot
 $ mka target-files-package dist
