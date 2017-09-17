@@ -1,6 +1,6 @@
 # Signing Ridon builds
-## Preparing the test keys and certificates
-Prepare all test keys and certificates needed to sign the apks as well as the image builds. These keys are stored in `~/.ridon-certs`. This is done in the builder machine. 
+## Preparing the keys and certificates
+Prepare all  keys and certificates needed to sign the apks as well as the image builds. These keys are stored in `~/.ridon-certs`. This is done in the builder machine. 
 
 ```
 $ mkdir ~/.ridon-certs
@@ -10,6 +10,12 @@ $ for x in releasekey platform shared media; do ./development/tools/make_key ~/.
 ```
 
 When you're asked for the password the first time (which is the `releasekey`), enter it. For the next keys you can optionally left them without password. For releasing trusted images, the certificates above should be issued by CA.
+
+Then check out key configuration repo:
+```
+$ croot
+$ git clone git@github.com:ridon/ridon_keys.git
+```
 
 ## Signing release images
 
