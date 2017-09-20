@@ -17,9 +17,9 @@ $ ~/.ridon-certs
 $ ln -sv otakey.pk8 cyngn-app.pk8
 $ ln -sv otakey.x509.pem cyngn-app.x509.pem
 $ ln -sv otakey.pk8 cyngn-priv-app.pk8
-$ ln -sv otakey.pk8 cyngn-priv-app.x509.pem
+$ ln -sv otakey.x509.pem cyngn-priv-app.x509.pem
 $ ln -sv otakey.pk8 testkey.pk8
-$ ln -sv otakey.pk8 testkey.x509.pem
+$ ln -sv otakey.x509.pem testkey.x509.pem
 
 ```
 
