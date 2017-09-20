@@ -13,6 +13,7 @@ When you're asked for the password the first time (which is the `releasekey`), e
 
 Symlink `otakey`:
 ```
+$ ~/.ridon-certs
 $ ln -sv otakey.pk8 cyngn-app.pk8
 $ ln -sv otakey.x509.pem cyngn-app.x509.pem
 $ ln -sv otakey.pk8 cyngn-priv-app.pk8
