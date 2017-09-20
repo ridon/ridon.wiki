@@ -12,7 +12,7 @@ This is the steps to prepare OTA images before an automatic mean can be develope
 * `OLD-signed-target-files.zip` is the `signed-target-files.zip` from the previous version.
 * `new-signed-target-files.zip` is the new signed build (not the image)
 * `incremental_ota_update.zip` is the OTA image
-* Noted: for ota update, use full OTA image from [Signing Build](https://github.com/ridon/ridon/wiki/Signing-builds#signing-release-images)
+* Incremental OTA error on update, please use full OTA image from [Signing Build](https://github.com/ridon/ridon/wiki/Signing-builds#signing-release-images)
 
 ### Example
 If we have one build, for example `fb5252de04`. Then we published it. Then if we have an update to that build, we will publish this under `fb5252de04` directory (see below). If we have another update, we will publish it again under this directory. If this update is for example `1244352332fe`, and we have another update for `1244352332fe`. Then we publish this under `1244352332fe` and not under `fb5252de04`.
