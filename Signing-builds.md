@@ -43,3 +43,5 @@ $ ./build/tools/releasetools/ota_from_target_files -k ~/.ridon-certs/releasekey 
 $ ls -l $OUT/*signed.zip
 ```
 The output is the `ridon-$MODVERSION-signed.zip` file in the `$OUT` directory. 
+
+Note: for ota update, please use variant `user` in breakfast command
