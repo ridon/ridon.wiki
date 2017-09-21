@@ -18,6 +18,8 @@ $ ln -sv otakey.pk8 cyngn-app.pk8
 $ ln -sv otakey.x509.pem cyngn-app.x509.pem
 $ ln -sv otakey.pk8 cyngn-priv-app.pk8
 $ ln -sv otakey.x509.pem cyngn-priv-app.x509.pem
+$ ln -sv otakey.pk8 ridon.pk8
+$ ln -sv otakey.x509.pem ridon.x509.pem
 $ ln -sv otakey.pk8 testkey.pk8
 $ ln -sv otakey.x509.pem testkey.x509.pem
 
@@ -36,12 +38,13 @@ The building is supposed to be done manually because of the use of the password.
 ```
 # ... then breakfast...but not brunch
 $ croot
-$ mka target-files-package dist
+$ mka BUILD_NUMBER=2017092101 target-files-package dist
 $ export MODVERSION=`grep -r ro.modversion $OUT/system/build.prop | cut -f2 -d=`
-$ ./build/tools/releasetools/sign_target_files_apks -o -d ~/.ridon-certs out/dist/*-target_files-*.zip signed-target_files.zip
-$ ./build/tools/releasetools/ota_from_target_files -k ~/.ridon-certs/releasekey --block --backup=true signed-target_files.zip $OUT/ridon-$MODVERSION-signed.zip
-$ ls -l $OUT/*signed.zip
+$ export BUILD_NUMBER=2017092101
+$ ./build/tools/releasetools/sign_target_files_apks -o -d ~/.ridon-certs out/dist/*-target_files-$BUILD_NUMBER.zip signed-target_files-$BUILD_NUMBER.zip
+$ ./build/tools/releasetools/ota_from_target_files -k ~/.ridon-certs/otakey --block --backup=true signed-target_files-$BUILD_NUMBER.zip $OUT/ridon-$MODVERSION-signed-$BUILD_NUMBER.zip
+$ ls -l $OUT/*signed-*.zip
 ```
-The output is the `ridon-$MODVERSION-signed.zip` file in the `$OUT` directory. 
+The output is the `ridon-$MODVERSION-signed-$BUILD_NUMBER.zip` file in the `$OUT` directory. 
 
 Note: for ota update, please use variant `user` in breakfast command
