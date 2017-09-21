@@ -25,7 +25,7 @@ $ croot
 $ export $BUILD=bacon                 # Product 
 $ export $BUILD_TYPE=unofficial       # unofficial, nightly, release, etc
 $ export BUILD_NUMBER=`cat out/build_number.txt` # the build number, eg fb5252de04, 20170807, etc
-$ mkdir ~/ridon/ROM/api/v1/$CM_BUILD/$BUILD_TYPE/$BUILD_NUMBER
+$ mkdir -p ~/ridon/ROM/api/v1/$CM_BUILD/$BUILD_TYPE/$BUILD_NUMBER
 $ pushd ~/ridon/ROM/api/v1/$CM_BUILD/$BUILD_TYPE/$BUILD_NUMBER
 # ... edit update.json
 $ pod
@@ -43,7 +43,7 @@ $ ID=${ID32:0:24}
 
 ### Prepare data
 * `datetime` is the output of `cat out/build_date.txt`, there is no quotes, only the number
-* `filename` is the image zip file name (only the file name without path). Must have the quotes. This is the `incremental_ota_update.zip` that we talked about in previous section.
+* `filename` is the image zip file name (only the file name without path). Must have the quotes. This is the ~~`incremental_ota_update.zip`~~ `ridon-$MODVERSION-signed-$BUILD_NUMBER.zip` that we talked about in previous section.
 * `ID` is the ID as captured above. Must have quotes
 * `BUILD_TYPE` is the build type: `unofficial`, `nightly`, etc
 * `URL` is the full URL of the image
