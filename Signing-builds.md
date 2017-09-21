@@ -47,4 +47,6 @@ $ ls -l $OUT/*signed-*.zip
 ```
 The output is the `ridon-$MODVERSION-signed-$BUILD_NUMBER.zip` file in the `$OUT` directory. 
 
-Note: for ota update, please use variant `user` in breakfast command
+Note: 
+* For ota update, please use variant `user` in breakfast command
+* `BUILD_NUMBER=2017092101`, use fulldate+number
