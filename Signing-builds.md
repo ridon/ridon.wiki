@@ -6,24 +6,10 @@ Prepare all  keys and certificates needed to sign the apks as well as the image 
 $ mkdir ~/.ridon-certs
 $ export subject='/C=ID/ST=Jawa Barat/L=Bojong Baru/O=Ridon/OU=Ridon Builders/CN=build.ridon.id/emailAddress=builder@ridon.id'
 $ croot
-$ for x in releasekey otakey platform shared media; do ./development/tools/make_key ~/.ridon-certs/$x "$subject";done
+$ for x in releasekey ridon otakey cyngn-app cyngn-priv-app platform shared media testkey; do ./development/tools/make_key ~/.ridon-certs/$x "$subject";done
 ```
 
 When you're asked for the password the first time (which is the `releasekey`), enter it. For the next keys you can optionally left them without password. For releasing trusted images, the certificates above should be issued by CA.
-
-Symlink `otakey`:
-```
-$ ~/.ridon-certs
-$ ln -sv otakey.pk8 cyngn-app.pk8
-$ ln -sv otakey.x509.pem cyngn-app.x509.pem
-$ ln -sv otakey.pk8 cyngn-priv-app.pk8
-$ ln -sv otakey.x509.pem cyngn-priv-app.x509.pem
-$ ln -sv otakey.pk8 ridon.pk8
-$ ln -sv otakey.x509.pem ridon.x509.pem
-$ ln -sv otakey.pk8 testkey.pk8
-$ ln -sv otakey.x509.pem testkey.x509.pem
-
-```
 
 Then check out key configuration repo:
 ```
