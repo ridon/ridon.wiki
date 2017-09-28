@@ -33,6 +33,12 @@ $ ls -l $OUT/*signed-*.zip
 ```
 The output is the `ridon-$MODVERSION-signed-$BUILD_NUMBER.zip` file in the `$OUT` directory. 
 
+### Using full ota for updates
+```
+$ mkdir ~/ridon/ROM/device-name/updates
+$ cp $OUT/ridon-$MODVERSION-signed-$BUILD_NUMBER.zip ~/ridon/ROM/device-name/updates/
+```
+ 
 Note: 
 * For ota update, please use variant `user` in breakfast command
 * `BUILD_NUMBER=2017092101`, use fulldate+number
