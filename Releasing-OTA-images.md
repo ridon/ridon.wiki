@@ -22,8 +22,8 @@ If we have one build, for example `fb5252de04`. Then we published it. Then if we
 ```
 $ croot
 # ... build your product
-$ export $BUILD=bacon                 # Product 
-$ export $BUILD_TYPE=unofficial       # unofficial, nightly, release, etc
+$ export BUILD=bacon                 # Product 
+$ export BUILD_TYPE=unofficial       # unofficial, nightly, release, etc
 $ export BUILD_NUMBER=`cat out/build_number.txt` # the build number, eg fb5252de04, 20170807, etc
 $ mkdir -p ~/ridon/ROM/api/v1/$CM_BUILD/$BUILD_TYPE/$BUILD_NUMBER
 $ pushd ~/ridon/ROM/api/v1/$CM_BUILD/$BUILD_TYPE/$BUILD_NUMBER
