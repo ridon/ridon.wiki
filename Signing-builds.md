@@ -14,7 +14,7 @@ When you're asked for the password the first time (which is the `releasekey`), e
 Then check out key configuration repo:
 ```
 $ croot
-$ git clone git@github.com:ridon/ridon_keys.git
+$ git clone git@github.com:ridon/ridon_keys.git vendor/cm-priv
 ```
 
 ## Signing release images
