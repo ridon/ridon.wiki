@@ -34,6 +34,7 @@ $ ls -l $OUT/*signed-*.zip
 The output is the `ridon-$MODVERSION-signed-$BUILD_NUMBER.zip` file in the `$OUT` directory. 
 
 ### Using full ota for updates
+[OTA Updates](https://github.com/ridon/ridon/wiki/Releasing-OTA-images)
 ```
 $ mkdir ~/ridon/ROM/device-name/updates
 $ cp $OUT/ridon-$MODVERSION-signed-$BUILD_NUMBER.zip ~/ridon/ROM/device-name/updates/
