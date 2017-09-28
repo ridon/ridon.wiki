@@ -4,7 +4,7 @@ Ridon is a mobile operating system built on top of Replicant, CyanogenMod and An
 
 # Meaning
 
-Click here: [Ridon](http://www.youtube.com/watch?v=epK-GJaCIII)
+Click here: [Ridon](https://www.youtube.com/watch?v=PvoihfDaXPg)
 
 # Before start
 
