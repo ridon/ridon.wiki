@@ -24,6 +24,7 @@ The building is supposed to be done manually because of the use of the password.
 ```
 # ... then breakfast...but not brunch
 $ croot
+$ sed -i 's/BUILD_KEYS := dev-keys/BUILD_KEYS := release-keys/' build/core/Makefile
 $ mka BUILD_NUMBER=2017092101 target-files-package dist
 $ export MODVERSION=`grep -r ro.modversion $OUT/system/build.prop | cut -f2 -d=`
 $ export BUILD_NUMBER=2017092101
