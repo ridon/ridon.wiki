@@ -12,15 +12,7 @@ Find your manifest file `(check inside ${ANDROID_BUILD_TOP}/.repo/manifests/)` a
 <project path="vendor/opengapps/sources/arm64" name="arm64" clone-depth="1" revision="master" remote="opengapps" />
 ```
 
-
-2. Set the desired OpenGapps variant
-
-In your `device/manufacturer/device-name/device.mk` file, in the beginning, add:
-```
-GAPPS_VARIANT := pico
-```
-
-3. Include the opengapps-packages.mk file
+2. Include the opengapps-packages.mk file
 
 The opengapps-packages.mk file will make the Android build system build the necessary `PRODUCT_PACKAGES`, and include the necessary `PRODUCT_COPY_FILES`.
 
@@ -28,6 +20,13 @@ In `device/manufacturer/device-name/device.mk` file, towards the end, add end of
 
 ```
 $(call inherit-product, vendor/opengapps/build/opengapps-packages.mk)
+```
+
+3. Set the desired OpenGapps variant
+
+In your `device/manufacturer/device-name/device.mk` file, in the beginning, add:
+```
+GAPPS_VARIANT := pico
 ```
 
 4. Disable stock packages overrides
