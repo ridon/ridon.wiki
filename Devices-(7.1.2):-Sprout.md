@@ -29,6 +29,8 @@ brunch sprout4
 ```
 
 ## Result
-You will have a zip file in `out/target/product/sprout4/` directory which you can transfer into an Onyx device and use recovery tool to flash it.
+You will have a zip file in `out/target/product/sprout4/` directory which you can transfer into an Sprout device and use recovery tool to flash it.
 
-##
+## Custom Recovery
+Install [Custom Recovery](https://github.com/ridon/ridon/wiki/Installing-Custom-Recovery:-Sprout)
+
